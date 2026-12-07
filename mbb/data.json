@@ -1,0 +1,447 @@
+{
+ "team": "Connecticut College Men's Basketball",
+ "school": "Connecticut College",
+ "metric": "CMJ (inches)",
+ "sourceWorkbook": "MBB Readiness Testing.xlsx",
+ "sourceModified": "2026-11-30T17:20:18.377Z",
+ "generatedAt": "2026-12-07T23:56:15+00:00",
+ "thresholds": {
+  "green": 0.92,
+  "yellow": 0.85
+ },
+ "theme": {
+  "primary": "#601A28",
+  "secondary": "#F4EFE7",
+  "tertiary": "#C5A05A"
+ },
+ "seasons": {
+  "2026-27": {
+   "weeks": [
+    "2026-10-30",
+    "2026-11-06",
+    "2026-11-13",
+    "2026-11-19",
+    "2026-11-30"
+   ],
+   "athletes": [
+    {
+     "name": "Greg Cantwell",
+     "careerPR": 29.5,
+     "seasonPR": 29.5,
+     "baseline": null,
+     "jumps": {
+      "2026-11-19": 24.0
+     }
+    },
+    {
+     "name": "Dylan Watson",
+     "careerPR": 34.4,
+     "seasonPR": 33.8,
+     "baseline": null,
+     "jumps": {
+      "2026-10-30": 32.7,
+      "2026-11-06": 33.0,
+      "2026-11-13": 30.2,
+      "2026-11-19": 26.0,
+      "2026-11-30": 25.1
+     }
+    },
+    {
+     "name": "Alden Doran",
+     "careerPR": 31.4,
+     "seasonPR": 31.4,
+     "baseline": 31.7,
+     "jumps": {
+      "2026-10-30": 28.9,
+      "2026-11-06": 28.1,
+      "2026-11-13": 29.0,
+      "2026-11-19": 25.1,
+      "2026-11-30": 27.8
+     }
+    },
+    {
+     "name": "Julius Powell",
+     "careerPR": 26.8,
+     "seasonPR": 26.8,
+     "baseline": 23.5,
+     "jumps": {
+      "2026-10-30": 20.0,
+      "2026-11-06": 21.0,
+      "2026-11-13": 25.2,
+      "2026-11-19": 20.5,
+      "2026-11-30": 25.1
+     }
+    },
+    {
+     "name": "Malcolm Albert",
+     "careerPR": 27.3,
+     "seasonPR": 27.3,
+     "baseline": 27.3,
+     "jumps": {
+      "2026-10-30": 26.6,
+      "2026-11-13": 26.1,
+      "2026-11-19": 25.5,
+      "2026-11-30": 27.9
+     }
+    },
+    {
+     "name": "Buckley (Bo) Moody",
+     "careerPR": 29.2,
+     "seasonPR": 29.2,
+     "baseline": 29.6,
+     "jumps": {
+      "2026-10-30": 28.7,
+      "2026-11-06": 27.1,
+      "2026-11-13": 27.3,
+      "2026-11-19": 25.9,
+      "2026-11-30": 26.1
+     }
+    },
+    {
+     "name": "Maxwell (Max) Portnoy",
+     "careerPR": 24.6,
+     "seasonPR": 24.6,
+     "baseline": 24.3,
+     "jumps": {
+      "2026-10-30": 22.8,
+      "2026-11-06": 23.0,
+      "2026-11-13": 23.0,
+      "2026-11-19": 22.6,
+      "2026-11-30": 24.6
+     }
+    },
+    {
+     "name": "Garrett Clar",
+     "careerPR": 29.2,
+     "seasonPR": 29.2,
+     "baseline": 27.1,
+     "jumps": {
+      "2026-10-30": 26.5,
+      "2026-11-06": 25.7,
+      "2026-11-13": 25.8,
+      "2026-11-19": 25.5,
+      "2026-11-30": 25.6
+     }
+    },
+    {
+     "name": "Will Phillips",
+     "careerPR": 29.3,
+     "seasonPR": 29.3,
+     "baseline": 29.1,
+     "jumps": {
+      "2026-11-13": 28.7,
+      "2026-11-19": 23.4,
+      "2026-11-30": 26.7
+     }
+    },
+    {
+     "name": "Gabriel (Gabe) D'Alessandro",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": 26.7,
+     "jumps": {}
+    },
+    {
+     "name": "Finn Brennan",
+     "careerPR": 25.4,
+     "seasonPR": 25.4,
+     "baseline": 25.4,
+     "jumps": {
+      "2026-10-30": 24.5,
+      "2026-11-06": 24.9,
+      "2026-11-13": 25.4,
+      "2026-11-19": 23.4,
+      "2026-11-30": 24.0
+     }
+    },
+    {
+     "name": "Jonathan (Jon) Nalty",
+     "careerPR": 31.2,
+     "seasonPR": 31.2,
+     "baseline": 31.1,
+     "jumps": {
+      "2026-11-19": 25.2
+     }
+    },
+    {
+     "name": "Henry Simon",
+     "careerPR": 27.8,
+     "seasonPR": 27.8,
+     "baseline": 27.8,
+     "jumps": {
+      "2026-11-19": 25.1
+     }
+    },
+    {
+     "name": "Colin McAloon",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Sam Clachko",
+     "careerPR": 27.6,
+     "seasonPR": 27.6,
+     "baseline": 27.6,
+     "jumps": {
+      "2026-11-19": 27.3
+     }
+    },
+    {
+     "name": "Toshiro (Toshi) Mahtani",
+     "careerPR": 30.0,
+     "seasonPR": 30.0,
+     "baseline": 30.0,
+     "jumps": {
+      "2026-11-19": 24.3,
+      "2026-11-30": 27.0
+     }
+    }
+   ],
+   "notes": {},
+   "absences": [],
+   "archived": []
+  },
+  "2024-25": {
+   "weeks": [
+    "2024-10-25",
+    "2024-11-01",
+    "2024-11-06",
+    "2024-11-13"
+   ],
+   "athletes": [
+    {
+     "name": "Alden Doran",
+     "careerPR": null,
+     "seasonPR": 29.8,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 24.9,
+      "2024-11-01": 27.9
+     }
+    },
+    {
+     "name": "Alex Mitchell",
+     "careerPR": null,
+     "seasonPR": 26.5,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 24.7,
+      "2024-11-01": 25.2
+     }
+    },
+    {
+     "name": "Andrew Hartel",
+     "careerPR": null,
+     "seasonPR": 25.3,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 22.5
+     }
+    },
+    {
+     "name": "Bo Moody",
+     "careerPR": null,
+     "seasonPR": 26.8,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 27.0,
+      "2024-11-01": 24.4
+     }
+    },
+    {
+     "name": "Cam Lewis",
+     "careerPR": null,
+     "seasonPR": 30.6,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 26.1,
+      "2024-11-01": 25.8
+     }
+    },
+    {
+     "name": "Cam Schainfeld",
+     "careerPR": null,
+     "seasonPR": 33.5,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 29.4,
+      "2024-11-01": 29.0
+     }
+    },
+    {
+     "name": "Dylan Watson",
+     "careerPR": null,
+     "seasonPR": 34.4,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 30.9,
+      "2024-11-01": 31.2
+     }
+    },
+    {
+     "name": "Edward Harrison",
+     "careerPR": null,
+     "seasonPR": 21.1,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 19.2,
+      "2024-11-01": 19.9
+     }
+    },
+    {
+     "name": "Elias Espinosa",
+     "careerPR": null,
+     "seasonPR": 24.8,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Garret Clar",
+     "careerPR": null,
+     "seasonPR": 28.9,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 27.2,
+      "2024-11-01": 27.5
+     }
+    },
+    {
+     "name": "Jay Royal",
+     "careerPR": null,
+     "seasonPR": 23.8,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Juju Powel",
+     "careerPR": null,
+     "seasonPR": 23.1,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 23.2,
+      "2024-11-01": 22.9
+     }
+    },
+    {
+     "name": "Martin Wilson",
+     "careerPR": null,
+     "seasonPR": 27.1,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 25.3,
+      "2024-11-01": 24.1
+     }
+    },
+    {
+     "name": "Matt Leaver",
+     "careerPR": null,
+     "seasonPR": 27.1,
+     "baseline": null,
+     "jumps": {
+      "2024-11-01": 27.0
+     }
+    },
+    {
+     "name": "Parrish Johnson",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Quron Zene",
+     "careerPR": null,
+     "seasonPR": 29.7,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 25.3
+     }
+    },
+    {
+     "name": "RJ Casey",
+     "careerPR": null,
+     "seasonPR": 26.5,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 26.3,
+      "2024-11-01": 23.2
+     }
+    },
+    {
+     "name": "Tom Harrison",
+     "careerPR": null,
+     "seasonPR": 28.4,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 26.5,
+      "2024-11-01": 23.6
+     }
+    },
+    {
+     "name": "Team Average",
+     "careerPR": null,
+     "seasonPR": 27.49411765,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 25.60714286,
+      "2024-11-01": 25.51538462
+     }
+    },
+    {
+     "name": "Procedure: Each athlete get 2 trials at a vertical jump with hands on hips. (No Piking, or bent knees)",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Scale: Best of 2 trial %",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "85% or lower Heavy Modifications",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "86% - 91% Light Modifications",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "92% or heigher No Modifications",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Readiness Scale 24 hours prior to Game",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Recovery Scale 48 Hours Post Game",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    }
+   ],
+   "notes": {},
+   "absences": [],
+   "archived": []
+  }
+ }
+}

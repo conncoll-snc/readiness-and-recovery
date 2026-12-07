@@ -1,0 +1,362 @@
+{
+ "team": "Connecticut College Women's Ice Hockey",
+ "school": "Connecticut College",
+ "metric": "CMJ (inches)",
+ "sourceWorkbook": "WIH In Season Readiness-Recovery Metric Tracking.xlsx",
+ "sourceModified": "2026-12-07T22:36:07.979Z",
+ "generatedAt": "2026-12-07T23:56:15+00:00",
+ "thresholds": {
+  "green": 0.92,
+  "yellow": 0.85
+ },
+ "theme": {
+  "primary": "#601A28",
+  "secondary": "#F4EFE7",
+  "tertiary": "#C5A05A"
+ },
+ "seasons": {
+  "2026-27": {
+   "weeks": [
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30",
+    "2026-12-07"
+   ],
+   "athletes": [
+    {
+     "name": "Morgan Barbossa",
+     "careerPR": 19.7,
+     "seasonPR": 19.7,
+     "baseline": 19.7,
+     "jumps": {
+      "2026-12-07": 19.9
+     }
+    },
+    {
+     "name": "Katelyn Barcza",
+     "careerPR": 19.4,
+     "seasonPR": 19.4,
+     "baseline": 18.9,
+     "jumps": {
+      "2026-11-16": 19.4,
+      "2026-11-23": 18.2,
+      "2026-11-30": 20.8,
+      "2026-12-07": 20.9
+     }
+    },
+    {
+     "name": "Elizabeth Bonner",
+     "careerPR": 27.2,
+     "seasonPR": 27.2,
+     "baseline": null,
+     "jumps": {
+      "2026-11-16": 24.2,
+      "2026-11-23": 24.0,
+      "2026-11-30": 27.2,
+      "2026-12-07": 25.7
+     }
+    },
+    {
+     "name": "Christy Chan",
+     "careerPR": 23.3,
+     "seasonPR": 23.3,
+     "baseline": 23.3,
+     "jumps": {
+      "2026-11-23": 20.9,
+      "2026-11-30": 23.5,
+      "2026-12-07": 20.9
+     }
+    },
+    {
+     "name": "Alex Erdman",
+     "careerPR": 17.7,
+     "seasonPR": 17.7,
+     "baseline": 16.8,
+     "jumps": {
+      "2026-11-16": 17.4,
+      "2026-11-23": 17.7,
+      "2026-11-30": 17.6,
+      "2026-12-07": 18.0
+     }
+    },
+    {
+     "name": "Olivia Fagan",
+     "careerPR": 19.9,
+     "seasonPR": 19.9,
+     "baseline": 18.5,
+     "jumps": {
+      "2026-11-16": 19.1,
+      "2026-11-23": 17.5,
+      "2026-11-30": 19.9,
+      "2026-12-07": 19.6
+     }
+    },
+    {
+     "name": "Sofia Donnelly",
+     "careerPR": 19.4,
+     "seasonPR": 19.4,
+     "baseline": 19.2,
+     "jumps": {
+      "2026-11-16": 18.6,
+      "2026-11-23": 18.3,
+      "2026-11-30": 19.4,
+      "2026-12-07": 19.9
+     }
+    },
+    {
+     "name": "Eliza Farwell",
+     "careerPR": 22.3,
+     "seasonPR": 22.3,
+     "baseline": null,
+     "jumps": {
+      "2026-11-16": 18.6,
+      "2026-11-23": 18.8,
+      "2026-12-07": 20.6
+     }
+    },
+    {
+     "name": "Sydney Ferguson",
+     "careerPR": 22.2,
+     "seasonPR": 22.2,
+     "baseline": 22.2,
+     "jumps": {
+      "2026-11-16": 20.1,
+      "2026-11-23": 20.0,
+      "2026-11-30": 20.9,
+      "2026-12-07": 21.8
+     }
+    },
+    {
+     "name": "Sasha Goldberg",
+     "careerPR": 19.6,
+     "seasonPR": 19.6,
+     "baseline": 19.4,
+     "jumps": {
+      "2026-11-16": 17.0,
+      "2026-11-23": 15.6,
+      "2026-11-30": 19.6,
+      "2026-12-07": 19.1
+     }
+    },
+    {
+     "name": "Helena Hewer",
+     "careerPR": 19.1,
+     "seasonPR": 19.1,
+     "baseline": 19.1,
+     "jumps": {
+      "2026-11-16": 18.5,
+      "2026-11-23": 17.2,
+      "2026-11-30": 18.6,
+      "2026-12-07": 18.3
+     }
+    },
+    {
+     "name": "Maya Lileika",
+     "careerPR": 21.7,
+     "seasonPR": 21.7,
+     "baseline": 20.9,
+     "jumps": {
+      "2026-11-23": 19.6,
+      "2026-11-30": 21.7,
+      "2026-12-07": 21.2
+     }
+    },
+    {
+     "name": "Caitlyn O'Donnell",
+     "careerPR": 18.9,
+     "seasonPR": 18.9,
+     "baseline": 18.1,
+     "jumps": {
+      "2026-11-16": 17.8,
+      "2026-11-23": 18.3,
+      "2026-11-30": 18.9,
+      "2026-12-07": 19.3
+     }
+    },
+    {
+     "name": "Olivia Montembeault",
+     "careerPR": 18.4,
+     "seasonPR": 18.4,
+     "baseline": 18.1,
+     "jumps": {
+      "2026-11-16": 18.4,
+      "2026-11-23": 16.7
+     }
+    },
+    {
+     "name": "Christine Oar",
+     "careerPR": 19.5,
+     "seasonPR": 19.5,
+     "baseline": 19.5,
+     "jumps": {
+      "2026-11-23": 17.7
+     }
+    },
+    {
+     "name": "Avery Olson",
+     "careerPR": 21.4,
+     "seasonPR": 21.4,
+     "baseline": 19.6,
+     "jumps": {
+      "2026-11-16": 20.2,
+      "2026-11-23": 19.4,
+      "2026-11-30": 21.4,
+      "2026-12-07": 22.6
+     }
+    },
+    {
+     "name": "Jane Pelletier",
+     "careerPR": 17.5,
+     "seasonPR": 17.5,
+     "baseline": 16.3,
+     "jumps": {
+      "2026-11-16": 15.8,
+      "2026-11-23": 15.6,
+      "2026-11-30": 17.5,
+      "2026-12-07": 16.7
+     }
+    },
+    {
+     "name": "Emma Peterson",
+     "careerPR": 21.8,
+     "seasonPR": 21.8,
+     "baseline": 20.0,
+     "jumps": {
+      "2026-11-16": 21.8,
+      "2026-11-23": 17.4,
+      "2026-11-30": 18.6,
+      "2026-12-07": 19.6
+     }
+    },
+    {
+     "name": "Caitlin Pierce",
+     "careerPR": 27.3,
+     "seasonPR": 27.3,
+     "baseline": 21.9,
+     "jumps": {
+      "2026-11-16": 18.8,
+      "2026-11-23": 18.5,
+      "2026-11-30": 27.3,
+      "2026-12-07": 20.6
+     }
+    },
+    {
+     "name": "Sofia Polizzi",
+     "careerPR": 19.2,
+     "seasonPR": 19.2,
+     "baseline": 19.2,
+     "jumps": {
+      "2026-11-23": 19.1,
+      "2026-11-30": 19.2,
+      "2026-12-07": 20.2
+     }
+    },
+    {
+     "name": "Lily Stern",
+     "careerPR": 22.2,
+     "seasonPR": 22.2,
+     "baseline": 21.7,
+     "jumps": {
+      "2026-11-16": 18.9,
+      "2026-11-23": 19.2,
+      "2026-11-30": 22.2,
+      "2026-12-07": 20.8
+     }
+    },
+    {
+     "name": "Lily Thomas",
+     "careerPR": 22.2,
+     "seasonPR": 22.2,
+     "baseline": 21.0,
+     "jumps": {
+      "2026-11-16": 18.7,
+      "2026-11-23": 18.2,
+      "2026-11-30": 22.2,
+      "2026-12-07": 21.4
+     }
+    },
+    {
+     "name": "Ashley Engle",
+     "careerPR": 22.0,
+     "seasonPR": 22.0,
+     "baseline": 22.0,
+     "jumps": {
+      "2026-11-16": 19.2,
+      "2026-11-23": 19.3,
+      "2026-11-30": 20.6,
+      "2026-12-07": 19.9
+     }
+    },
+    {
+     "name": "Jessica Pistorino",
+     "careerPR": 17.8,
+     "seasonPR": 17.8,
+     "baseline": 17.8,
+     "jumps": {
+      "2026-11-16": 16.1,
+      "2026-11-23": 15.4,
+      "2026-11-30": 17.6,
+      "2026-12-07": 16.9
+     }
+    },
+    {
+     "name": "Eva Mayo",
+     "careerPR": 19.6,
+     "seasonPR": 19.6,
+     "baseline": 19.6,
+     "jumps": {
+      "2026-11-16": 17.7,
+      "2026-11-23": 16.6,
+      "2026-11-30": 19.2,
+      "2026-12-07": 17.8
+     }
+    },
+    {
+     "name": "Meghan Loeber",
+     "careerPR": 21.6,
+     "seasonPR": 21.6,
+     "baseline": 21.6,
+     "jumps": {
+      "2026-11-16": 17.2,
+      "2026-11-30": 20.6,
+      "2026-12-07": 20.9
+     }
+    },
+    {
+     "name": "Vittoria Rodenhiser",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Eva Mai Whyte",
+     "careerPR": 17.2,
+     "seasonPR": 17.2,
+     "baseline": 15.9,
+     "jumps": {
+      "2026-11-16": 15.9,
+      "2026-11-23": 15.8,
+      "2026-11-30": 17.2,
+      "2026-12-07": 17.3
+     }
+    },
+    {
+     "name": "Brooke",
+     "careerPR": 20.3,
+     "seasonPR": 20.3,
+     "baseline": null,
+     "jumps": {
+      "2026-11-16": 18.6,
+      "2026-11-23": 16.7,
+      "2026-11-30": 19.6,
+      "2026-12-07": 20.3
+     }
+    }
+   ],
+   "notes": {},
+   "absences": [],
+   "archived": []
+  }
+ }
+}

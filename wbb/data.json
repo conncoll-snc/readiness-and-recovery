@@ -1,0 +1,437 @@
+{
+ "team": "Connecticut College Women's Basketball",
+ "school": "Connecticut College",
+ "metric": "CMJ (inches)",
+ "sourceWorkbook": "WBB Readiness Testing.xlsx",
+ "sourceModified": "2026-12-04T20:07:01.154Z",
+ "generatedAt": "2026-12-07T23:56:15+00:00",
+ "thresholds": {
+  "green": 0.92,
+  "yellow": 0.85
+ },
+ "theme": {
+  "primary": "#601A28",
+  "secondary": "#F4EFE7",
+  "tertiary": "#C5A05A"
+ },
+ "seasons": {
+  "2026-27": {
+   "weeks": [
+    "2026-10-23",
+    "2026-10-30",
+    "2026-11-06",
+    "2026-11-11",
+    "2026-11-13",
+    "2026-11-20",
+    "2026-12-04"
+   ],
+   "athletes": [
+    {
+     "name": "Hayle Thompson",
+     "careerPR": 19.4,
+     "seasonPR": 17.9,
+     "baseline": 17.9,
+     "jumps": {
+      "2026-10-23": 15.5,
+      "2026-10-30": 16.5,
+      "2026-11-06": 16.4,
+      "2026-11-11": 17.9,
+      "2026-11-13": 16.7,
+      "2026-11-20": 16.5,
+      "2026-12-04": 16.3
+     }
+    },
+    {
+     "name": "Coco Rourke",
+     "careerPR": 19.7,
+     "seasonPR": 19.6,
+     "baseline": 19.6,
+     "jumps": {
+      "2026-10-23": 16.7,
+      "2026-10-30": 16.6,
+      "2026-11-06": 16.8,
+      "2026-11-11": 17.2,
+      "2026-11-13": 16.6,
+      "2026-11-20": 16.0,
+      "2026-12-04": 16.8
+     }
+    },
+    {
+     "name": "Paige Raynor",
+     "careerPR": 18.2,
+     "seasonPR": 16.9,
+     "baseline": 16.9,
+     "jumps": {
+      "2026-10-23": 14.5,
+      "2026-11-06": 15.0,
+      "2026-11-11": 16.3,
+      "2026-11-13": 15.4,
+      "2026-11-20": 15.4,
+      "2026-12-04": 16.3
+     }
+    },
+    {
+     "name": "Francesca Mazzini",
+     "careerPR": 21.2,
+     "seasonPR": 21.2,
+     "baseline": 21.2,
+     "jumps": {
+      "2026-10-23": 18.5,
+      "2026-10-30": 18.6,
+      "2026-11-06": 18.8,
+      "2026-11-11": 20.3,
+      "2026-11-13": 19.4,
+      "2026-11-20": 19.2,
+      "2026-12-04": 18.8
+     }
+    },
+    {
+     "name": "Mia Xerras",
+     "careerPR": 18.0,
+     "seasonPR": 18.0,
+     "baseline": 18.0,
+     "jumps": {
+      "2026-10-23": 15.0,
+      "2026-10-30": 15.0,
+      "2026-11-06": 15.0,
+      "2026-11-11": 16.2,
+      "2026-11-13": 15.0,
+      "2026-11-20": 15.0,
+      "2026-12-04": 15.5
+     }
+    },
+    {
+     "name": "Lily Funk",
+     "careerPR": 14.6,
+     "seasonPR": 14.4,
+     "baseline": 14.4,
+     "jumps": {
+      "2026-10-23": 14.2,
+      "2026-10-30": 13.3,
+      "2026-11-06": 14.0,
+      "2026-11-11": 13.2,
+      "2026-11-13": 13.7,
+      "2026-11-20": 13.4,
+      "2026-12-04": 13.6
+     }
+    },
+    {
+     "name": "Addi Hunter",
+     "careerPR": 17.3,
+     "seasonPR": 17.3,
+     "baseline": 17.3,
+     "jumps": {
+      "2026-10-23": 15.4,
+      "2026-10-30": 15.8,
+      "2026-11-06": 15.6,
+      "2026-11-11": 16.0,
+      "2026-11-13": 15.9,
+      "2026-11-20": 15.1,
+      "2026-12-04": 15.6
+     }
+    },
+    {
+     "name": "Valeria Santiago Ded\u00f3s",
+     "careerPR": 21.2,
+     "seasonPR": 21.2,
+     "baseline": 21.2,
+     "jumps": {
+      "2026-10-23": 17.9,
+      "2026-10-30": 18.3,
+      "2026-11-06": 17.9,
+      "2026-11-11": 19.8,
+      "2026-11-13": 15.6,
+      "2026-11-20": 17.9,
+      "2026-12-04": 20.1
+     }
+    },
+    {
+     "name": "Catie Hurley",
+     "careerPR": 18.6,
+     "seasonPR": 16.9,
+     "baseline": 16.9,
+     "jumps": {
+      "2026-10-23": 14.3,
+      "2026-10-30": 13.8,
+      "2026-11-06": 14.1,
+      "2026-11-11": 15.7,
+      "2026-11-13": 15.2,
+      "2026-11-20": 13.4,
+      "2026-12-04": 13.8
+     }
+    },
+    {
+     "name": "Keaton Arangua-Egbert",
+     "careerPR": 19.6,
+     "seasonPR": 19.6,
+     "baseline": null,
+     "jumps": {
+      "2026-10-30": 19.1,
+      "2026-11-06": 19.6,
+      "2026-11-13": 19.9,
+      "2026-11-20": 19.3
+     }
+    },
+    {
+     "name": "Clara",
+     "careerPR": 17.1,
+     "seasonPR": 17.1,
+     "baseline": null,
+     "jumps": {
+      "2026-11-06": 17.1,
+      "2026-11-11": 18.9,
+      "2026-11-13": 15.6,
+      "2026-11-20": 18.0
+     }
+    }
+   ],
+   "notes": {},
+   "absences": [],
+   "archived": []
+  },
+  "2024-25": {
+   "weeks": [
+    "2024-10-25",
+    "2024-11-01",
+    "2024-11-08",
+    "2024-11-13"
+   ],
+   "athletes": [
+    {
+     "name": "Addi Hunter",
+     "careerPR": null,
+     "seasonPR": 16.9,
+     "baseline": null,
+     "jumps": {
+      "2024-11-01": 16.4,
+      "2024-11-08": 16.0,
+      "2024-11-13": 16.0
+     }
+    },
+    {
+     "name": "Avery Burns",
+     "careerPR": null,
+     "seasonPR": 24.4,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 20.3,
+      "2024-11-01": 21.1,
+      "2024-11-08": 20.2,
+      "2024-11-13": 21.4
+     }
+    },
+    {
+     "name": "Catherine Cole",
+     "careerPR": null,
+     "seasonPR": 17.9,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 16.3,
+      "2024-11-01": 17.1,
+      "2024-11-13": 16.3
+     }
+    },
+    {
+     "name": "Catie Donadio",
+     "careerPR": null,
+     "seasonPR": 17.7,
+     "baseline": null,
+     "jumps": {
+      "2024-11-01": 17.2,
+      "2024-11-08": 16.3,
+      "2024-11-13": 17.1
+     }
+    },
+    {
+     "name": "Catie Hurley",
+     "careerPR": null,
+     "seasonPR": 18.6,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 16.3,
+      "2024-11-01": 17.0
+     }
+    },
+    {
+     "name": "Charlotte Head",
+     "careerPR": null,
+     "seasonPR": 18.3,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 16.2,
+      "2024-11-01": 15.4,
+      "2024-11-08": 16.8,
+      "2024-11-13": 17.2
+     }
+    },
+    {
+     "name": "Coco Rourke",
+     "careerPR": null,
+     "seasonPR": 19.7,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 17.1,
+      "2024-11-01": 17.9,
+      "2024-11-08": 18.0,
+      "2024-11-13": 18.2
+     }
+    },
+    {
+     "name": "Hallie O'Toole",
+     "careerPR": null,
+     "seasonPR": 15.6,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 13.8,
+      "2024-11-01": 13.6,
+      "2024-11-08": 13.4,
+      "2024-11-13": 14.6
+     }
+    },
+    {
+     "name": "Hayle Thompson",
+     "careerPR": null,
+     "seasonPR": 19.4,
+     "baseline": null,
+     "jumps": {
+      "2024-11-08": 17.7,
+      "2024-11-13": 17.5
+     }
+    },
+    {
+     "name": "Lily Funk",
+     "careerPR": null,
+     "seasonPR": 14.6,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 13.5,
+      "2024-11-01": 13.8,
+      "2024-11-08": 13.0,
+      "2024-11-13": 14.4
+     }
+    },
+    {
+     "name": "Mia Xerras",
+     "careerPR": null,
+     "seasonPR": 16.8,
+     "baseline": null,
+     "jumps": {
+      "2024-11-01": 15.5,
+      "2024-11-08": 15.6,
+      "2024-11-13": 16.4
+     }
+    },
+    {
+     "name": "Paige Raynor",
+     "careerPR": null,
+     "seasonPR": 18.2,
+     "baseline": null,
+     "jumps": {
+      "2024-11-01": 16.5,
+      "2024-11-08": 16.7,
+      "2024-11-13": 17.7
+     }
+    },
+    {
+     "name": "Sydney Feeney",
+     "careerPR": null,
+     "seasonPR": 21.2,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 17.6,
+      "2024-11-01": 18.8,
+      "2024-11-13": 17.7
+     }
+    },
+    {
+     "name": "Sydney Marshall",
+     "careerPR": null,
+     "seasonPR": 24.0,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 22.5,
+      "2024-11-01": 23.5,
+      "2024-11-08": 21.6,
+      "2024-11-13": 22.4
+     }
+    },
+    {
+     "name": "Valeria Santiago Ded\u00f3s",
+     "careerPR": null,
+     "seasonPR": 20.9,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 20.3,
+      "2024-11-01": 20.5,
+      "2024-11-08": 20.5,
+      "2024-11-13": 16.1
+     }
+    },
+    {
+     "name": "Team Average",
+     "careerPR": null,
+     "seasonPR": 18.94666667,
+     "baseline": null,
+     "jumps": {
+      "2024-10-25": 17.39,
+      "2024-11-01": 17.45,
+      "2024-11-08": 17.15,
+      "2024-11-13": 17.35714286
+     }
+    },
+    {
+     "name": "Procedure: Each athlete get 2 trials at a vertical jump with hands on hips. (No Piking, or bent knees)",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Scale: Best of 2 trial %",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "85% or lower Heavy Modifications",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "86% - 91% Light Modifications",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "92% or heigher No Modifications",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Readiness Scale 24 hours prior to Game",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Recovery Scale 48 Hours Post Game",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    }
+   ],
+   "notes": {},
+   "absences": [],
+   "archived": []
+  }
+ }
+}

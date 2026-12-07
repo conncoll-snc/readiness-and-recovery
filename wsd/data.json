@@ -1,0 +1,257 @@
+{
+ "team": "Connecticut College Women's Swim and Dive",
+ "school": "Connecticut College",
+ "metric": "Vertical Jump (inches)",
+ "sourceWorkbook": "CCWSD In Season Readiness Metric Tracking 2024-2025.xlsx",
+ "sourceModified": "2026-11-30T21:05:40.892Z",
+ "generatedAt": "2026-12-07T23:56:15+00:00",
+ "thresholds": {
+  "green": 0.92,
+  "yellow": 0.85
+ },
+ "theme": {
+  "primary": "#601A28",
+  "secondary": "#F4EFE7",
+  "tertiary": "#C5A05A"
+ },
+ "seasons": {
+  "2026-27": {
+   "weeks": [
+    "2026-11-13",
+    "2026-11-19"
+   ],
+   "athletes": [
+    {
+     "name": "Abby Bertolette",
+     "careerPR": 12.3,
+     "seasonPR": 12.3,
+     "baseline": 12.3,
+     "jumps": {
+      "2026-11-19": 12.5
+     }
+    },
+    {
+     "name": "Campbell Baumgartner",
+     "careerPR": 19.1,
+     "seasonPR": 19.1,
+     "baseline": 19.1,
+     "jumps": {
+      "2026-11-13": 18.3,
+      "2026-11-19": 17.9
+     }
+    },
+    {
+     "name": "Cassie Toler",
+     "careerPR": 19.4,
+     "seasonPR": 19.4,
+     "baseline": 19.4,
+     "jumps": {
+      "2026-11-13": 18.6,
+      "2026-11-19": 18.6
+     }
+    },
+    {
+     "name": "Chloe Frandsen",
+     "careerPR": 15.8,
+     "seasonPR": 15.8,
+     "baseline": 15.8,
+     "jumps": {
+      "2026-11-13": 14.8,
+      "2026-11-19": 16.6
+     }
+    },
+    {
+     "name": "Ella Behling",
+     "careerPR": 18.4,
+     "seasonPR": 18.4,
+     "baseline": 18.0,
+     "jumps": {
+      "2026-11-13": 18.4,
+      "2026-11-19": 19.4
+     }
+    },
+    {
+     "name": "Elle Yarborough",
+     "careerPR": 15.1,
+     "seasonPR": 15.1,
+     "baseline": 15.1,
+     "jumps": {
+      "2026-11-13": 14.2,
+      "2026-11-19": 14.5
+     }
+    },
+    {
+     "name": "Emma Lent",
+     "careerPR": 15.0,
+     "seasonPR": 15.0,
+     "baseline": 14.8,
+     "jumps": {
+      "2026-11-13": 15.0,
+      "2026-11-19": 15.0
+     }
+    },
+    {
+     "name": "Hope Lane",
+     "careerPR": 16.0,
+     "seasonPR": 16.0,
+     "baseline": 16.0,
+     "jumps": {
+      "2026-11-13": 15.5,
+      "2026-11-19": 15.9
+     }
+    },
+    {
+     "name": "Lauren Multari",
+     "careerPR": 15.3,
+     "seasonPR": 15.3,
+     "baseline": 15.3,
+     "jumps": {
+      "2026-11-13": 15.2,
+      "2026-11-19": 15.9
+     }
+    },
+    {
+     "name": "Morganne Young",
+     "careerPR": 19.4,
+     "seasonPR": 19.4,
+     "baseline": null,
+     "jumps": {
+      "2026-11-13": 19.4,
+      "2026-11-19": 18.4
+     }
+    },
+    {
+     "name": "Natalie Rassiger",
+     "careerPR": 13.6,
+     "seasonPR": 13.6,
+     "baseline": 13.6,
+     "jumps": {
+      "2026-11-19": 15.7
+     }
+    },
+    {
+     "name": "Sada Fleichaker",
+     "careerPR": 15.9,
+     "seasonPR": 15.9,
+     "baseline": 15.9,
+     "jumps": {
+      "2026-11-13": 14.7,
+      "2026-11-19": 15.3
+     }
+    },
+    {
+     "name": "Stephanie Shawaryn",
+     "careerPR": 16.6,
+     "seasonPR": 16.6,
+     "baseline": 15.8,
+     "jumps": {
+      "2026-11-13": 16.6,
+      "2026-11-19": 15.9
+     }
+    },
+    {
+     "name": "Tessa Gordon",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Sophia Carliss",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Addy",
+     "careerPR": null,
+     "seasonPR": null,
+     "baseline": null,
+     "jumps": {}
+    },
+    {
+     "name": "Lily Werges",
+     "careerPR": 18.5,
+     "seasonPR": 18.5,
+     "baseline": 18.5,
+     "jumps": {
+      "2026-11-13": 18.4,
+      "2026-11-19": 17.5
+     }
+    },
+    {
+     "name": "Caleigh Parent",
+     "careerPR": 17.4,
+     "seasonPR": 17.4,
+     "baseline": 17.4,
+     "jumps": {
+      "2026-11-13": 16.4,
+      "2026-11-19": 16.6
+     }
+    },
+    {
+     "name": "Anabelle Orth",
+     "careerPR": 15.0,
+     "seasonPR": 15.0,
+     "baseline": 14.5,
+     "jumps": {
+      "2026-11-13": 15.0,
+      "2026-11-19": 14.7
+     }
+    },
+    {
+     "name": "Lucy Doyle",
+     "careerPR": 16.4,
+     "seasonPR": 16.4,
+     "baseline": 16.4,
+     "jumps": {
+      "2026-11-13": 15.5,
+      "2026-11-19": 15.0
+     }
+    },
+    {
+     "name": "Rowan Albertson",
+     "careerPR": 14.4,
+     "seasonPR": 14.4,
+     "baseline": 13.6,
+     "jumps": {
+      "2026-11-13": 14.4,
+      "2026-11-19": 13.5
+     }
+    },
+    {
+     "name": "Chloe Ursu",
+     "careerPR": 15.0,
+     "seasonPR": 15.0,
+     "baseline": 15.0,
+     "jumps": {
+      "2026-11-19": 15.4
+     }
+    },
+    {
+     "name": "Finnley Chambers",
+     "careerPR": 16.1,
+     "seasonPR": 16.1,
+     "baseline": 15.3,
+     "jumps": {
+      "2026-11-13": 16.1,
+      "2026-11-19": 15.5
+     }
+    },
+    {
+     "name": "Ava Castillo",
+     "careerPR": 16.6,
+     "seasonPR": 16.6,
+     "baseline": 16.5,
+     "jumps": {
+      "2026-11-13": 16.6
+     }
+    }
+   ],
+   "notes": {},
+   "absences": [],
+   "archived": []
+  }
+ }
+}
