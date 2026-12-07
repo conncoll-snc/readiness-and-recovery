@@ -267,10 +267,10 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
 
 <nav class="tabbar" aria-label="Dashboard views">
   <div class="tabbar-inner" role="tablist">
-    <button class="tab-btn active" type="button" role="tab" aria-selected="true" aria-controls="view-coaching" id="tab-coaching" data-view="view-coaching">Coaching Dashboard</button>
-    <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="view-enter" id="tab-enter" data-view="view-enter">Enter Results</button>
-    <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="view-individual" id="tab-individual" data-view="view-individual">Individual Dashboard</button>
     <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="view-setup" id="tab-setup" data-view="view-setup">Setup</button>
+    <button class="tab-btn active" type="button" role="tab" aria-selected="true" aria-controls="view-coaching" id="tab-coaching" data-view="view-coaching">Coaching Dashboard</button>
+    <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="view-individual" id="tab-individual" data-view="view-individual">Individual Dashboard</button>
+    <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="view-enter" id="tab-enter" data-view="view-enter">Enter Results</button>
   </div>
 </nav>
 
@@ -300,12 +300,12 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
       <button type="button" class="light-btn" id="btnRefresh">Refresh data</button>
     </div>
 
-  <div class="fixed-note"><b>How it works:</b> <b>Recovery %</b> always compares a jump to that athlete's <b>Season PR</b>. Career PR is display only. The <b>Stage Ready Performance</b> brand and the <b>black accents</b> (#111111) never change; only Primary, Secondary, and Tertiary move. Donut colors follow the band each value falls in: dusty sage (#7A8B5A) in the Green band, yellow (#D9A400) in the Yellow band, and red (#B42318) below it. Jumps are entered on Enter Results; download the updated data file there to keep a copy of everything entered.</div>
+  <div class="fixed-note"><b>How it works:</b> <b>Recovery %</b> always compares a jump to that athlete's <b>Season PR</b>. Career PR is display only. The active brand sets the logo, the name, and the Primary, Secondary, and Tertiary colors; the <b>black accents</b> (#111111) never change. Donut colors follow the band each value falls in: dusty sage (#7A8B5A) in the Green band, yellow (#D9A400) in the Yellow band, and red (#B42318) below it. The Green Share donut uses its own scale: green at 90% or above, yellow at 60% or above, and red below 60%. Jumps are entered on Enter Results; download the updated data file there to keep a copy of everything entered.</div>
 
     <div class="setup-grid">
       <div class="setup-card dark">
         <h3>Brands - Primary - Secondary - Tertiary <span class="pending-tag" data-pending="theme">Not yet in the workbook</span></h3>
-        <p class="card-sub">A brand is a college name plus its three colors. Pick a saved brand and both dashboards re-skin live. The SRP brand mark and the black accents stay fixed in every brand.</p>
+        <p class="card-sub">A brand is a college name plus its three colors. Pick a saved brand and both dashboards re-skin live: logo, name, and colors together. The black accents stay fixed in every brand.</p>
         <div class="brand-list" id="brandList" role="group" aria-label="Saved brands"></div>
         <div class="brand-confirm" id="brandConfirm" hidden>
           <span id="brandConfirmText"></span>
@@ -620,14 +620,15 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
   function showBaseline(){ return allAthletes().some(function(a){ return a.baseline!==null&&a.baseline!==undefined; }); }
 
   var DONUT_COLORS={green:'#7A8B5A',yellow:'#D9A400',red:'#B42318',neutral:'#9a948c'};
-  function donutHTML(arcId,valId,pctRatio){
+  function shareBandOf(r){ if(r===null) return 'neutral'; if(r>=0.90) return 'green'; if(r>=0.60) return 'yellow'; return 'red'; }
+  function donutHTML(arcId,valId,pctRatio,bandFn){
     var pct=pctRatio===null?null:pctRatio*100;
     var dash=pct===null?'0 339.3':(Math.min(pct,100)/100*339.292).toFixed(1)+' 339.3';
-    var color=pct===null?DONUT_COLORS.neutral:DONUT_COLORS[bandOf(pctRatio)];
+    var color=pct===null?DONUT_COLORS.neutral:DONUT_COLORS[(bandFn||bandOf)(pctRatio)];
     return {dash:dash,color:color};
   }
-  function setDonut(arcId,valId,ratio){
-    var arc=$(arcId),v=$(valId),d=donutHTML(arcId,valId,ratio);
+  function setDonut(arcId,valId,ratio,bandFn){
+    var arc=$(arcId),v=$(valId),d=donutHTML(arcId,valId,ratio,bandFn);
     if(arc){ arc.setAttribute('stroke-dasharray',d.dash); arc.setAttribute('stroke',d.color); }
     if(v) v.textContent=ratio===null?'-':(ratio*100).toFixed(1)+'%';
   }
@@ -680,7 +681,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
       [b.primary,b.secondary,b.tertiary].forEach(function(c){ var i=document.createElement('i'); i.style.background=c; sw.appendChild(i); });
       btn.appendChild(sw); btn.appendChild(document.createTextNode(b.name));
       btn.addEventListener('click',function(){ selectBrand(b.id); });
-      if(b.id==='srp'){ list.appendChild(btn); return; }
+      if(b.builtin){ list.appendChild(btn); return; }
       var wrap=document.createElement('span'); wrap.className='brand-item'; wrap.appendChild(btn);
       var del=document.createElement('button'); del.type='button'; del.className='brand-x'; del.textContent='x'; del.setAttribute('aria-label','Delete brand '+b.name);
       del.addEventListener('click',function(){
@@ -698,6 +699,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     applyColor('primary',b.primary); applyColor('secondary',b.secondary); applyColor('tertiary',b.tertiary);
     if(b.dark) root.style.setProperty('--primary-dark',b.dark);
     applyCollege(b.college);
+    applyBrandIdentity(b);
     renderBrands();
     if(!silent&&old!==b.name) logEdit('theme','Active brand',old,b.name);
   }
@@ -708,6 +710,21 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     $('indivTeamName').innerHTML=teamLine;
     $('setupTeamName').textContent=state.raw.team;
     $('setupSchool').textContent=college;
+  }
+  function brandIdentity(b){
+    var full=b.fullName||b.college||b.name||'';
+    var mark=b.mark||full.split(/\s+/).filter(Boolean).map(function(w){ return w.charAt(0); }).join('').slice(0,3).toUpperCase();
+    var top=b.railTop, em=b.railEm;
+    if(!top){ var words=full.split(/\s+/).filter(Boolean); em=words.length>1?words[words.length-1]:''; top=words.slice(0,words.length-1).join(' ')||full; }
+    return {mark:mark,full:full,top:top,em:em};
+  }
+  function applyBrandIdentity(b){
+    var idn=brandIdentity(b);
+    var markEl=document.querySelector('.brand-mark'); if(markEl) markEl.textContent=idn.mark;
+    var nameEl=document.querySelector('.brand-name strong'); if(nameEl) nameEl.textContent=idn.full;
+    document.querySelectorAll('.rail-brand .srp').forEach(function(el){ el.innerHTML=esc(idn.top)+(idn.em?'<br><em>'+esc(idn.em)+'</em>':''); });
+    document.title='Readiness Dashboard - '+idn.full;
+    if(state.raw) $('pageFooter').textContent=idn.full+' - Readiness and Recovery dashboard - Data: '+(state.raw.sourceWorkbook||'workbook')+', as of '+fmtTimestamp(state.raw.sourceModified)+'.';
   }
 
   function renderSetup(){
@@ -761,7 +778,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     var pill=$('teamPill'); pill.className='pill '+(stats.avg===null?'neutral':tb); pill.innerHTML='<i></i> Team: '+(stats.avg===null?'No data':bandLabel(tb));
     var gCount=stats.classified.filter(function(x){ return bandOf(x.ratio)==='green'; }).length;
     setDonut('donutOverallArc','donutOverallVal',stats.avg);
-    setDonut('donutAvgArc','donutAvgVal',stats.classified.length?gCount/stats.classified.length:null);
+    setDonut('donutAvgArc','donutAvgVal',stats.classified.length?gCount/stats.classified.length:null,shareBandOf);
     setDonut('donutMedArc','donutMedVal',stats.median);
     $('donutOverallCap').textContent=stats.classified.length?('Mean recovery across '+stats.classified.length+' classified athletes ('+stats.tested+' tested). Athletes with no Season PR are excluded.'):'No classified athletes this week.';
     $('donutAvgCap').textContent=stats.classified.length?(gCount+' of '+stats.classified.length+' classified athletes in the Green band for the '+fmtDate(w)+' session.'):'No classified athletes this week.';
@@ -1025,7 +1042,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
       state.archived[s]=new Set(sd.archived||[]);
     });
     var theme=json.theme||{primary:'#601A28',secondary:'#F4EFE7',tertiary:'#C5A05A'};
-    state.brands=[{id:'srp',name:'SRP',college:json.school||'',primary:String(theme.primary).toUpperCase(),secondary:String(theme.secondary).toUpperCase(),tertiary:String(theme.tertiary).toUpperCase(),dark:'#2A0F1C'}];
+    state.brands=[{id:'srp',name:'SRP',college:json.school||'',primary:String(theme.primary).toUpperCase(),secondary:String(theme.secondary).toUpperCase(),tertiary:String(theme.tertiary).toUpperCase(),dark:'#2A0F1C',builtin:true,mark:'SRP',fullName:'Stage Ready Performance',railTop:'Stage Ready',railEm:'Performance'},{id:'cc',name:'Connecticut College',college:'Connecticut College',primary:'#002F5F',secondary:'#E9EFF5',tertiary:'#9EC3DE',dark:'#001E3C',builtin:true,mark:'CC',fullName:'Connecticut College',railTop:'Connecticut',railEm:'College'}];
     state.activeBrandId='srp';
     var wl=weeks();
     state.currentWeek=wl[wl.length-1];
