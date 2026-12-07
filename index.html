@@ -300,7 +300,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
       <button type="button" class="light-btn" id="btnRefresh">Refresh data</button>
     </div>
 
-  <div class="fixed-note"><b>How it works:</b> <b>Recovery %</b> always compares a jump to that athlete's <b>Season PR</b>. Career PR is display only. The active brand sets the logo, the name, and the Primary, Secondary, and Tertiary colors; the <b>black accents</b> (#111111) never change. Donut colors follow the band each value falls in: dusty sage (#7A8B5A) in the Green band, yellow (#D9A400) in the Yellow band, and red (#B42318) below it. The Green Share donut uses its own scale: green at 90% or above, yellow at 60% or above, and red below 60%. Jumps are entered on Enter Results; download the updated data file there to keep a copy of everything entered.</div>
+  <div class="fixed-note"><b>How it works:</b> <b>Recovery %</b> always compares a jump to that athlete's <b>Season PR</b>. Career PR is display only. The active brand sets the logo, the name, and the Primary, Secondary, and Tertiary colors; the <b>black accents</b> (#111111) never change. Donut colors follow the band each value falls in: dusty sage (#7A8B5A) in the Green band, yellow (#D9A400) in the Yellow band, and red (#B42318) below it. The Green Share donut uses its own scale: green at 90% or above, yellow at 60% or above, and red below 60%. Jumps are entered on Enter Results. Entries and edits are remembered on this device; submit your changes from Setup to get them into the workbook, and download the updated data file there to keep a portable copy.</div>
 
     <div class="setup-grid">
       <div class="setup-card dark">
@@ -351,6 +351,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
         <label id="noteLabel">Week note</label>
         <textarea id="noteText" placeholder="Write your note to the coach for this week..."></textarea>
       </div>
+      <div style="margin-top:12px"><button type="button" class="dark-btn" data-submit-changes>Submit changes</button> <span class="card-sub" data-submit-status></span></div>
     </div>
 
     <div class="setup-card">
@@ -362,10 +363,12 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
 
     <div class="setup-card">
       <h3>Export Changes</h3>
-      <p class="card-sub" id="exportSummary">No edits yet this session. Edits to notes, absence reasons, thresholds, theme colors, brands, and archives are kept in this browser only.</p>
-      <button type="button" class="dark-btn" id="btnExport">Export changes</button>
+      <p class="card-sub" id="exportSummary">No edits yet. Edits to notes, absence reasons, thresholds, theme colors, brands, and archives are saved in this browser on this device, so they survive a refresh. They reach the workbook only when you submit them and they are applied.</p>
+      <button type="button" class="dark-btn" data-submit-changes>Submit changes</button>
+      <button type="button" class="light-btn" id="btnExport">Export changes</button>
+      <p class="card-sub" data-submit-status style="margin:10px 0 0"></p>
       <span class="pending-tag" data-pending="any">Not yet in the workbook</span>
-      <p class="card-sub" style="margin:12px 0 0">Export downloads a JSON file listing every edit made during this session, with the old value and the new value for each one, so the changes can be applied back to the workbook later.</p>
+      <p class="card-sub" style="margin:12px 0 0">Submit downloads one file with every edit and the updated data, ready to send to George, who applies it to the workbook. Once the changes are in the workbook they sync to every device. Export downloads just the edit list, with the old value and the new value for each one.</p>
     </div>
 
     <div class="setup-foot-note">The note for the selected week appears at the bottom of the Coaching Dashboard. Absence reasons appear in its Did Not Test section and on the athlete's Individual Dashboard.</div>
@@ -422,7 +425,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
           <div id="seasonBarText"><b>Current season.</b> Archiving the season locks its notes, absence reasons, and thresholds in this browser session.</div>
           <button type="button" class="mini-btn" id="btnArchiveSeason">Archive Season</button>
           <div class="sc" id="seasonConfirm" hidden>
-            <span><b>Archive this season?</b> It stays viewable from the season selector, read only in this session. The change is kept in this browser only.</span>
+            <span><b>Archive this season?</b> It stays viewable from the season selector, read only in this session. The change is saved in this browser on this device only.</span>
             <button type="button" class="mini-btn" id="btnConfirmSeason">Yes, Archive Season</button>
             <button type="button" class="mini-btn" id="btnCancelSeason">Cancel</button>
           </div>
@@ -543,7 +546,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     thresholds:{green:0.92,yellow:0.85},
     notes:{}, absences:{}, archived:{}, archivedSeasons:{},
     edits:[], editedAreas:{},
-    brands:[], activeBrandId:'srp', brandSeq:0, pendingBrandDelete:null
+    brands:[], activeBrandId:'srp', brandSeq:0, pendingBrandDelete:null, base:null, baseModified:null
   };
 
   function logEdit(area,field,oldValue,newValue,extra){
@@ -551,7 +554,79 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     state.editedAreas[area]=true; state.editedAreas.any=true;
     document.querySelectorAll('[data-pending="'+area+'"]').forEach(function(el){ el.classList.add('show'); });
     document.querySelectorAll('[data-pending="any"]').forEach(function(el){ el.classList.add('show'); });
-    $('exportSummary').textContent=state.edits.length+' edit'+(state.edits.length===1?'':'s')+' made this session, kept in this browser only. Export downloads the full list.';
+    $('exportSummary').textContent=state.edits.length+' edit'+(state.edits.length===1?'':'s')+' saved on this device. Submit or export downloads the full list.';
+    persistLocal();
+  }
+  var LS_KEY='readinessLocalV1';
+  function captureBase(json){
+    var base={notes:{},absences:{},thresholds:{green:state.thresholds.green,yellow:state.thresholds.yellow},athletes:{},archived:{}};
+    Object.keys(state.notes).forEach(function(k){ base.notes[k]=state.notes[k]; });
+    Object.keys(state.absences).forEach(function(k){ base.absences[k]=state.absences[k]; });
+    state.seasons.forEach(function(sn){
+      var sd=json.seasons[sn]||{};
+      base.archived[sn]=sd.archived||[];
+      base.athletes[sn]={};
+      (sd.athletes||[]).forEach(function(a){
+        base.athletes[sn][a.name]={jumps:Object.assign({},a.jumps||{}),seasonPR:(a.seasonPR===undefined?null:a.seasonPR),careerPR:(a.careerPR===undefined?null:a.careerPR),baseline:(a.baseline===undefined?null:a.baseline)};
+      });
+    });
+    state.base=base; state.baseModified=json.sourceModified||null;
+  }
+  function persistLocal(){
+    try{
+      if(!state.raw||!state.base) return;
+      var payload={v:1,savedAt:new Date().toISOString(),baseModified:state.baseModified,base:state.base,data:buildExportData(),brands:state.brands,activeBrandId:state.activeBrandId,archivedSeasons:state.archivedSeasons,edits:state.edits,editedAreas:state.editedAreas};
+      localStorage.setItem(LS_KEY,JSON.stringify(payload));
+    }catch(e){}
+  }
+  function restoreLocal(){
+    var stored=null;
+    try{ var rawLs=localStorage.getItem(LS_KEY); if(rawLs) stored=JSON.parse(rawLs); }catch(e){}
+    if(!stored||!stored.base||!stored.data||!stored.data.seasons) return;
+    var base=stored.base, data=stored.data, entryDiffs=0;
+    if(data.thresholds) state.thresholds={green:(data.thresholds.green||state.thresholds.green),yellow:(data.thresholds.yellow||state.thresholds.yellow)};
+    state.seasons.forEach(function(sn){
+      var sd=data.seasons[sn]; if(!sd) return;
+      Object.keys(sd.notes||{}).forEach(function(w){
+        var k=sn+'|'+w;
+        if(sd.notes[w]!==(base.notes[k]||'')) state.notes[k]=sd.notes[w];
+      });
+      (sd.absences||[]).forEach(function(ab){
+        var k=ab.season+'|'+ab.week+'|'+ab.athlete;
+        if((ab.reason||'')!==(base.absences[k]||'')) state.absences[k]=ab.reason||'';
+      });
+      var baseArch=base.archived[sn]||[], storedArch=sd.archived||[];
+      storedArch.forEach(function(n){ if(baseArch.indexOf(n)<0) state.archived[sn].add(n); });
+      baseArch.forEach(function(n){ if(storedArch.indexOf(n)<0) state.archived[sn].delete(n); });
+      var fresh={}; (state.raw.seasons[sn].athletes||[]).forEach(function(a){ fresh[a.name]=a; });
+      (sd.athletes||[]).forEach(function(sa){
+        var ba=(base.athletes[sn]||{})[sa.name], fa=fresh[sa.name];
+        if(!ba||!fa) return;
+        var weekSet={};
+        Object.keys(ba.jumps||{}).forEach(function(w){ weekSet[w]=true; });
+        Object.keys(sa.jumps||{}).forEach(function(w){ weekSet[w]=true; });
+        Object.keys(weekSet).forEach(function(w){
+          var sv=(sa.jumps&&sa.jumps[w]!==undefined)?sa.jumps[w]:null;
+          var bv=(ba.jumps&&ba.jumps[w]!==undefined)?ba.jumps[w]:null;
+          if(sv!==bv){ if(sv===null) delete fa.jumps[w]; else fa.jumps[w]=sv; entryDiffs++; }
+        });
+        ['seasonPR','careerPR','baseline'].forEach(function(f){
+          var sv=(sa[f]===undefined?null:sa[f]), bv=(ba[f]===undefined?null:ba[f]);
+          if(sv!==bv){ fa[f]=sv; entryDiffs++; }
+        });
+      });
+    });
+    state.archivedSeasons=stored.archivedSeasons||{};
+    (stored.brands||[]).forEach(function(sb){
+      var ex=null; state.brands.forEach(function(b){ if(b.id===sb.id) ex=b; });
+      if(ex) Object.assign(ex,sb); else state.brands.push(sb);
+    });
+    if(stored.activeBrandId&&state.brands.some(function(b){ return b.id===stored.activeBrandId; })) state.activeBrandId=stored.activeBrandId;
+    if(!state.edits.length&&stored.edits&&stored.edits.length){
+      state.edits=stored.edits; state.editedAreas=stored.editedAreas||{};
+      $('exportSummary').textContent=state.edits.length+' edit'+(state.edits.length===1?'':'s')+' restored from this device. Submit or export downloads the full list.';
+    }
+    state.dataDirty=entryDiffs;
   }
   function shade(hex,amt){
     var n=parseInt(hex.slice(1),16),r=(n>>16)&255,g=(n>>8)&255,b=n&255;
@@ -701,6 +776,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     applyCollege(b.college);
     applyBrandIdentity(b);
     renderBrands();
+    persistLocal();
     if(!silent&&old!==b.name) logEdit('theme','Active brand',old,b.name);
   }
   function applyCollege(college){
@@ -949,7 +1025,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
 
   function updateEntryStatus(){
     var el=$('entryStatus'); if(!el) return;
-    el.innerHTML=state.dataDirty?('<b>'+state.dataDirty+' unsaved change'+(state.dataDirty===1?'':'s')+'.</b> Download the updated data file to keep them; entries typed here are not stored when this page closes.'):'All entries match the loaded data file.';
+    el.innerHTML=state.dataDirty?('<b>'+state.dataDirty+' change'+(state.dataDirty===1?'':'s')+' saved on this device.</b> Not in the workbook yet. Submit your changes from the Setup page to make them permanent, or download the updated data file to keep a portable copy.'):'All entries match the loaded data file.';
   }
   function entryInput(field,name,val,label){
     return '<input type="number" class="entry-input" step="0.1" min="0" inputmode="decimal" data-entry="'+field+'" data-athlete="'+esc(name)+'" value="'+(val===null||val===undefined?'':val)+'" aria-label="'+esc(name)+' - '+label+'">';
@@ -980,6 +1056,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     if(field==='jump'){ if(val===null) delete a.jumps[state.entryWeek]; else a.jumps[state.entryWeek]=val; }
     else a[field]=val;
     state.dataDirty++;
+    persistLocal();
     renderAll();
   }
   function buildExportData(){
@@ -1044,6 +1121,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     var theme=json.theme||{primary:'#601A28',secondary:'#F4EFE7',tertiary:'#C5A05A'};
     state.brands=[{id:'srp',name:'SRP',college:json.school||'',primary:String(theme.primary).toUpperCase(),secondary:String(theme.secondary).toUpperCase(),tertiary:String(theme.tertiary).toUpperCase(),dark:'#2A0F1C',builtin:true,mark:'SRP',fullName:'Stage Ready Performance',railTop:'Stage Ready',railEm:'Performance'},{id:'cc',name:'Connecticut College',college:'Connecticut College',primary:'#002F5F',secondary:'#E9EFF5',tertiary:'#9EC3DE',dark:'#001E3C',builtin:true,mark:'CC',fullName:'Connecticut College',railTop:'Connecticut',railEm:'College'}];
     state.activeBrandId='srp';
+    captureBase(json); restoreLocal();
     var wl=weeks();
     state.currentWeek=wl[wl.length-1];
     state.entryWeek=state.currentWeek;
@@ -1052,7 +1130,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     state.selectedAthlete=act.length?act[0].name:null;
     $('dataStatus').innerHTML='Workbook data as of <b>'+esc(fmtTimestamp(json.sourceModified))+'</b> - Source: '+esc(json.sourceWorkbook||'workbook')+' - '+(json.team||'');
     $('pageFooter').textContent='Stage Ready Performance - Readiness and Recovery dashboard - Data: '+(json.sourceWorkbook||'workbook')+', as of '+fmtTimestamp(json.sourceModified)+'.';
-    selectBrand('srp',true);
+    selectBrand(state.activeBrandId||'srp',true);
     $('loadingPanel').hidden=true; $('errorPanel').hidden=true; $('app').hidden=false;
     renderAll();
   }
@@ -1127,6 +1205,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
         var json=JSON.parse(String(reader.result||''));
         if(!json||!json.seasons||!Object.keys(json.seasons).length) throw new Error('bad file');
         state.dataDirty=0;
+        try{ localStorage.removeItem(LS_KEY); }catch(e){} state.edits=[]; state.editedAreas={};
         initFromData(json);
         $('entryStatus').innerHTML='<b>Data file imported.</b> The dashboards now show the imported file.';
       }catch(e){
@@ -1166,7 +1245,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     pick.addEventListener('input',function(){
       var b=activeBrand(); if(!b) return;
       var old=b[k]; b[k]=pick.value.toUpperCase(); if(k==='primary') delete b.dark;
-      applyColor(k,b[k]); renderBrands();
+      applyColor(k,b[k]); renderBrands(); persistLocal();
     });
     pick.addEventListener('change',function(){ var b=activeBrand(); if(b) logEdit('theme','Theme color: '+k+' ('+b.name+')',null,b[k]); });
   });
@@ -1215,18 +1294,27 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;color:#5a544c;font-siz
     var btn=this;
     if(state.dataDirty>0&&!state.refreshArmed){
       state.refreshArmed=true;
-      btn.textContent='Discard '+state.dataDirty+' unsaved entries and refresh?';
+      btn.textContent='Refresh from the workbook? Entries saved on this device will be reapplied.';
       setTimeout(function(){ state.refreshArmed=false; btn.textContent='Refresh data'; },5000);
       return;
     }
     state.refreshArmed=false; btn.textContent='Refresh data';
-    var editsBefore=state.edits.length;
     loadData(true).then(function(){
-      state.dataDirty=0; updateEntryStatus();
-      if(editsBefore) $('exportSummary').textContent=editsBefore+' edits from before the refresh are still listed in this session log. Refreshed workbook values replaced the starting values on screen.';
+      updateEntryStatus();
+      $('dataStatus').innerHTML='Workbook data refreshed as of <b>'+esc(fmtTimestamp(state.raw.sourceModified))+'</b>. Changes saved on this device were reapplied.';
     });
   });
   $('btnRetry').addEventListener('click',function(){ $('errorPanel').hidden=true; $('loadingPanel').hidden=false; loadData(true); });
+  function submitChanges(){
+    persistLocal();
+    var payload={submittedAt:new Date().toISOString(),sourceWorkbook:state.raw?state.raw.sourceWorkbook:null,workbookDataAsOf:state.raw?state.raw.sourceModified:null,note:'Changes made in the web app. Apply the data section to the workbook, or use the edits list to apply them by hand. Once they are in the workbook they sync to every device.',editCount:state.edits.length,edits:state.edits,data:buildExportData()};
+    var blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a'); a.href=url; a.download='readiness-submission.json'; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); },2000);
+    document.querySelectorAll('[data-submit-status]').forEach(function(el){ el.textContent='Submission file downloaded. Send it to George and he will apply it to the workbook.'; });
+  }
+  document.querySelectorAll('[data-submit-changes]').forEach(function(b){ b.addEventListener('click',submitChanges); });
   $('btnExport').addEventListener('click',function(){
     var payload={exportedAt:new Date().toISOString(),sourceWorkbook:state.raw?state.raw.sourceWorkbook:null,workbookDataAsOf:state.raw?state.raw.sourceModified:null,note:'Edits made in the web app during this session only. The app does not write to the workbook; apply these changes to the workbook manually.',editCount:state.edits.length,edits:state.edits};
     var blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
