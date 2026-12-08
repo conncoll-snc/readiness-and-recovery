@@ -3,8 +3,8 @@
  "school": "Connecticut College",
  "metric": "CMJ (inches)",
  "sourceWorkbook": "MIH In Season Readiness Metric Tracking.xlsx",
- "sourceModified": "2026-12-07T20:21:08.721Z",
- "generatedAt": "2026-12-07T20:34:33+00:00",
+ "sourceModified": "2026-12-08T19:11:23.494Z",
+ "generatedAt": "2026-12-08T19:15:09+00:00",
  "thresholds": {
   "green": 0.92,
   "yellow": 0.85
