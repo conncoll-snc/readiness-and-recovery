@@ -2,9 +2,9 @@
  "team": "Connecticut College Men's Basketball",
  "school": "Connecticut College",
  "metric": "CMJ (inches)",
- "sourceWorkbook": "MBB Readiness Testing.xlsx",
- "sourceModified": "2026-11-30T17:20:18.377Z",
- "generatedAt": "2026-12-08T00:00:47+00:00",
+ "sourceWorkbook": "MBB Readiness Testing - Current.xlsx",
+ "sourceModified": "2026-12-08T19:15:56.449Z",
+ "generatedAt": "2026-12-08T19:25:15+00:00",
  "thresholds": {
   "green": 0.92,
   "yellow": 0.85
@@ -199,7 +199,13 @@
      }
     }
    ],
-   "notes": {},
+   "notes": {
+    "2026-10-30": "",
+    "2026-11-06": "",
+    "2026-11-13": "",
+    "2026-11-19": "",
+    "2026-11-30": ""
+   },
    "absences": [],
    "archived": []
   },
@@ -380,7 +386,12 @@
      }
     }
    ],
-   "notes": {},
+   "notes": {
+    "2024-10-25": "",
+    "2024-11-01": "",
+    "2024-11-06": "",
+    "2024-11-13": ""
+   },
    "absences": [],
    "archived": []
   }

@@ -2,9 +2,9 @@
  "team": "Connecticut College Women's Ice Hockey",
  "school": "Connecticut College",
  "metric": "CMJ (inches)",
- "sourceWorkbook": "WIH In Season Readiness-Recovery Metric Tracking.xlsx",
- "sourceModified": "2026-12-07T22:36:07.979Z",
- "generatedAt": "2026-12-07T23:56:15+00:00",
+ "sourceWorkbook": "WIH In Season Readiness-Recovery Metric Tracking - Current.xlsx",
+ "sourceModified": "2026-12-08T19:22:09.667Z",
+ "generatedAt": "2026-12-08T19:25:15+00:00",
  "thresholds": {
   "green": 0.92,
   "yellow": 0.85
@@ -46,8 +46,8 @@
     },
     {
      "name": "Elizabeth Bonner",
-     "careerPR": 27.2,
-     "seasonPR": 27.2,
+     "careerPR": null,
+     "seasonPR": null,
      "baseline": null,
      "jumps": {
       "2026-11-16": 24.2,
@@ -81,8 +81,8 @@
     },
     {
      "name": "Olivia Fagan",
-     "careerPR": 19.9,
-     "seasonPR": 19.9,
+     "careerPR": 19.1,
+     "seasonPR": 19.1,
      "baseline": 18.5,
      "jumps": {
       "2026-11-16": 19.1,
@@ -93,8 +93,8 @@
     },
     {
      "name": "Sofia Donnelly",
-     "careerPR": 19.4,
-     "seasonPR": 19.4,
+     "careerPR": 19.2,
+     "seasonPR": 19.2,
      "baseline": 19.2,
      "jumps": {
       "2026-11-16": 18.6,
@@ -128,8 +128,8 @@
     },
     {
      "name": "Sasha Goldberg",
-     "careerPR": 19.6,
-     "seasonPR": 19.6,
+     "careerPR": 19.4,
+     "seasonPR": 19.4,
      "baseline": 19.4,
      "jumps": {
       "2026-11-16": 17.0,
@@ -152,8 +152,8 @@
     },
     {
      "name": "Maya Lileika",
-     "careerPR": 21.7,
-     "seasonPR": 21.7,
+     "careerPR": 20.9,
+     "seasonPR": 20.9,
      "baseline": 20.9,
      "jumps": {
       "2026-11-23": 19.6,
@@ -163,8 +163,8 @@
     },
     {
      "name": "Caitlyn O'Donnell",
-     "careerPR": 18.9,
-     "seasonPR": 18.9,
+     "careerPR": 18.3,
+     "seasonPR": 18.3,
      "baseline": 18.1,
      "jumps": {
       "2026-11-16": 17.8,
@@ -194,8 +194,8 @@
     },
     {
      "name": "Avery Olson",
-     "careerPR": 21.4,
-     "seasonPR": 21.4,
+     "careerPR": 20.2,
+     "seasonPR": 20.2,
      "baseline": 19.6,
      "jumps": {
       "2026-11-16": 20.2,
@@ -206,8 +206,8 @@
     },
     {
      "name": "Jane Pelletier",
-     "careerPR": 17.5,
-     "seasonPR": 17.5,
+     "careerPR": 16.3,
+     "seasonPR": 16.3,
      "baseline": 16.3,
      "jumps": {
       "2026-11-16": 15.8,
@@ -253,8 +253,8 @@
     },
     {
      "name": "Lily Stern",
-     "careerPR": 22.2,
-     "seasonPR": 22.2,
+     "careerPR": 21.7,
+     "seasonPR": 21.7,
      "baseline": 21.7,
      "jumps": {
       "2026-11-16": 18.9,
@@ -265,8 +265,8 @@
     },
     {
      "name": "Lily Thomas",
-     "careerPR": 22.2,
-     "seasonPR": 22.2,
+     "careerPR": 21.0,
+     "seasonPR": 21.0,
      "baseline": 21.0,
      "jumps": {
       "2026-11-16": 18.7,
@@ -331,8 +331,8 @@
     },
     {
      "name": "Eva Mai Whyte",
-     "careerPR": 17.2,
-     "seasonPR": 17.2,
+     "careerPR": 15.9,
+     "seasonPR": 15.9,
      "baseline": 15.9,
      "jumps": {
       "2026-11-16": 15.9,
@@ -343,8 +343,8 @@
     },
     {
      "name": "Brooke",
-     "careerPR": 20.3,
-     "seasonPR": 20.3,
+     "careerPR": null,
+     "seasonPR": null,
      "baseline": null,
      "jumps": {
       "2026-11-16": 18.6,
@@ -354,7 +354,12 @@
      }
     }
    ],
-   "notes": {},
+   "notes": {
+    "2026-11-16": "",
+    "2026-11-23": "",
+    "2026-11-30": "",
+    "2026-12-07": ""
+   },
    "absences": [],
    "archived": []
   }
