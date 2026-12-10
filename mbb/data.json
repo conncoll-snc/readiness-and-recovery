@@ -3,8 +3,8 @@
  "school": "Connecticut College",
  "metric": "CMJ (inches)",
  "sourceWorkbook": "MBB Readiness Testing - Current.xlsx",
- "sourceModified": "2026-12-08T19:29:24.087Z",
- "generatedAt": "2026-12-08T19:37:45+00:00",
+ "sourceModified": "2026-12-10T12:05:57.493Z",
+ "generatedAt": "2026-12-10T12:09:56+00:00",
  "thresholds": {
   "green": 0.92,
   "yellow": 0.85
@@ -21,7 +21,8 @@
     "2026-11-06",
     "2026-11-13",
     "2026-11-19",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-10"
    ],
    "athletes": [
     {
@@ -74,8 +75,8 @@
     },
     {
      "name": "Malcolm Albert",
-     "careerPR": 27.3,
-     "seasonPR": 27.3,
+     "careerPR": 27.9,
+     "seasonPR": 27.9,
      "baseline": 27.3,
      "jumps": {
       "2026-10-30": 26.6,
