@@ -3,8 +3,8 @@
  "school": "Connecticut College",
  "metric": "Vertical Jump (inches)",
  "sourceWorkbook": "CCWSD In Season Readiness Metric Tracking 2024-2025 - Current.xlsx",
- "sourceModified": "2026-12-10T21:13:35.928Z",
- "generatedAt": "2026-12-10T21:14:56+00:00",
+ "sourceModified": "2026-12-10T21:15:58.573Z",
+ "generatedAt": "2026-12-10T21:19:55+00:00",
  "thresholds": {
   "green": 0.92,
   "yellow": 0.85
@@ -56,8 +56,8 @@
     },
     {
      "name": "Chloe Frandsen",
-     "careerPR": 15.8,
-     "seasonPR": 15.8,
+     "careerPR": 16.6,
+     "seasonPR": 16.6,
      "baseline": 15.8,
      "jumps": {
       "2026-11-13": 14.8,
@@ -110,8 +110,8 @@
     },
     {
      "name": "Lauren Multari",
-     "careerPR": 15.3,
-     "seasonPR": 15.3,
+     "careerPR": 15.9,
+     "seasonPR": 15.9,
      "baseline": 15.3,
      "jumps": {
       "2026-11-13": 15.2,
@@ -194,8 +194,8 @@
     },
     {
      "name": "Caleigh Parent",
-     "careerPR": 17.4,
-     "seasonPR": 17.4,
+     "careerPR": 17.8,
+     "seasonPR": 17.8,
      "baseline": 17.4,
      "jumps": {
       "2026-11-13": 16.4,
@@ -225,8 +225,8 @@
     },
     {
      "name": "Rowan Albertson",
-     "careerPR": 14.4,
-     "seasonPR": 14.4,
+     "careerPR": 15.3,
+     "seasonPR": 15.3,
      "baseline": 13.6,
      "jumps": {
       "2026-11-13": 14.4,
@@ -236,8 +236,8 @@
     },
     {
      "name": "Chloe Ursu",
-     "careerPR": 15.0,
-     "seasonPR": 15.0,
+     "careerPR": 15.4,
+     "seasonPR": 15.4,
      "baseline": 15.0,
      "jumps": {
       "2026-11-19": 15.4
