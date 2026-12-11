@@ -3,8 +3,8 @@
  "school": "Connecticut College",
  "metric": "CMJ (inches)",
  "sourceWorkbook": "WBB Readiness Testing - Current.xlsx",
- "sourceModified": "2026-12-08T19:29:29.493Z",
- "generatedAt": "2026-12-08T19:37:45+00:00",
+ "sourceModified": "2026-12-11T13:06:32.746Z",
+ "generatedAt": "2026-12-11T13:10:04+00:00",
  "thresholds": {
   "green": 0.92,
   "yellow": 0.85
@@ -23,7 +23,8 @@
     "2026-11-11",
     "2026-11-13",
     "2026-11-20",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-11"
    ],
    "athletes": [
     {
